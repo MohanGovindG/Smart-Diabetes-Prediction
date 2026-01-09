@@ -37,3 +37,5 @@ No-Code/Low-Code: Users don't need to write traditional code; the AI scaffolds t
 If you are using this app for personal health reasons, please note:
 
 Not a Diagnosis: A machine learning model is based on historical data and probability; it cannot replace a clinical diagnosis from a licensed healthcare provider. Always consult a doctor for medical advice
+
+[Live Demo](https://diabetes-predictor-b8b1859f.base44.app/)
