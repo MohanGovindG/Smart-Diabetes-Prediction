@@ -1,11 +1,44 @@
-# Smart Diabetes Risk Prediction System
+# Smart Diabetes Risk Prediction and
+# Location-Based Healthcare Assistance System
 
-A full-stack educational healthcare assistance web application implementing a four-layer architecture:
+## Project Overview
 
-1. **Presentation Layer** — HTML5, CSS3, Bootstrap 5, JavaScript, Leaflet + OpenStreetMap, Chart.js, jsPDF
-2. **Backend Layer** — Java 17+, Spring Boot 3.2.5, Spring Data JPA, Spring Security (BCrypt + JWT), REST APIs
-3. **ML Layer** — Python, Pandas, NumPy, Scikit-learn, Flask microservice
-4. **Data Layer** — MySQL (`database/schema.sql`), with an optional H2 local demo profile (`application-h2.properties`)
+A web-based healthcare application that estimates
+diabetes risk using BMI and additional health
+parameters and helps users find nearby hospitals
+through live location detection.
+
+## Features
+
+- User Registration and Login
+- BMI Calculation
+- ML-Based Diabetes Risk Prediction
+- Health Recommendations
+- Live Location Detection
+- Nearby Diabetes Hospital Finder
+- Interactive Maps and Navigation
+- Health Assessment History
+
+## Technologies Used
+
+- Frontend: HTML, CSS, Bootstrap, JavaScript
+- Backend: Java, Spring Boot
+- Machine Learning: Python, Scikit-Learn
+- Database: MySQL
+- Maps: Leaflet, OpenStreetMap
+
+## Installation
+
+1. Clone the repository.
+2. Install the required dependencies.
+3. Configure the database.
+4. Configure the backend.
+5. Start the machine learning service.
+6. Run the application.
+
+## Developed By
+
+G.Mohan Govind
 
 ---
 
